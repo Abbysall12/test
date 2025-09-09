@@ -13,7 +13,7 @@ void main() {
   // Demonstrate base class (BankAccount)
   print('\n----- BASE CLASS: BANK ACCOUNT -----');
   var baseAccount = BankAccount(
-    owner: 'John Doe',
+    owner: 'Jack Cyrus',
     initialBalance: 1000.0,
     accountNumber: 12345678,
   );
@@ -50,7 +50,7 @@ void main() {
   // Demonstrate first derived class (SavingsAccount)
   print('\n\n----- DERIVED CLASS: SAVINGS ACCOUNT -----');
   var savingsAccount = SavingsAccount(
-    owner: 'Jane Smith',
+    owner: 'Diobert atiluna',
     initialBalance: 2000.0,
     accountNumber: 23456789,
     interestRate: 0.03, // 3% interest
@@ -75,7 +75,7 @@ void main() {
   // Demonstrate second derived class (CheckingAccount)
   print('\n\n----- DERIVED CLASS: CHECKING ACCOUNT -----');
   var checkingAccount = CheckingAccount(
-    owner: 'Robert Johnson',
+    owner: 'Abraham Sablada',
     initialBalance: 500.0,
     accountNumber: 34567890,
     overdraftLimit: 200.0,
@@ -94,7 +94,7 @@ void main() {
   // Demonstrate third derived class (CreditAccount)
   print('\n\n----- DERIVED CLASS: CREDIT ACCOUNT -----');
   var creditAccount = CreditAccount(
-    owner: 'Emily Davis',
+    owner: 'Yancy bien',
     accountNumber: 45678901,
     creditLimit: 1000.0,
     interestRate: 0.015, // 1.5% monthly interest
